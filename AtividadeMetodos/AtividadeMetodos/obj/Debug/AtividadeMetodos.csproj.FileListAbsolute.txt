@@ -1,0 +1,7 @@
+C:\Users\pedro\source\repos\AtividadeMetodos\AtividadeMetodos\bin\Debug\AtividadeMetodos.exe.config
+C:\Users\pedro\source\repos\AtividadeMetodos\AtividadeMetodos\bin\Debug\AtividadeMetodos.exe
+C:\Users\pedro\source\repos\AtividadeMetodos\AtividadeMetodos\bin\Debug\AtividadeMetodos.pdb
+C:\Users\pedro\source\repos\AtividadeMetodos\AtividadeMetodos\obj\Debug\AtividadeMetodos.csproj.AssemblyReference.cache
+C:\Users\pedro\source\repos\AtividadeMetodos\AtividadeMetodos\obj\Debug\AtividadeMetodos.csproj.CoreCompileInputs.cache
+C:\Users\pedro\source\repos\AtividadeMetodos\AtividadeMetodos\obj\Debug\AtividadeMetodos.exe
+C:\Users\pedro\source\repos\AtividadeMetodos\AtividadeMetodos\obj\Debug\AtividadeMetodos.pdb
